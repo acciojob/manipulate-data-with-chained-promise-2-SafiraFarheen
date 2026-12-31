@@ -4,7 +4,9 @@ const arr = [1, 2, 3, 4];
 
 function manipulateData(numbers) {
   return new Promise((resolve) => {
-    resolve(numbers);
+	  setTimeout(()=>{
+		  resolve(numbers);
+	  },3000);
   })
     .then((nums) => {
       return new Promise((resolve) => {
